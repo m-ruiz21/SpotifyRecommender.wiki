@@ -2,7 +2,7 @@
 - [Purpose](#Purpose)
 - [Design](#Design)
 - [Routes](#Routes)
-    - [Search Playlists](#Search-Playlist)
+    - [Search Playlists](#Search-Playlists)
     - [Get Playlist Features](#Get-Playlist-Features)
 
 
