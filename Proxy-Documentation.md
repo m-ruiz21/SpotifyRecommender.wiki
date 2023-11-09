@@ -90,7 +90,7 @@ GET {azure function name}/api/playlist_search/{search query}
 ## Get Playlist Features
 ### Get Playlist Features Request
 ```js
-GET {azure function name}/api/playlist_rating/{search query}
+GET {azure function name}/api/playlist_rating/{id}
 ```
 
 ### Get Playlist Features Response
