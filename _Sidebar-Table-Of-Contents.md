@@ -11,3 +11,5 @@
     - [Data Processing](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Data-Processing)
 - Model
     - [Model Scope](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Model-Scope)
+    - [Model Architecture](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Model-Architecture)
+- API
