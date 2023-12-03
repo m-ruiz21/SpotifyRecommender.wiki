@@ -12,4 +12,5 @@
 - Model
     - [Model Scope](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Model-Scope)
     - [Model Architecture](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Model-Architecture)
+    - [Model API]()
 - Interface (API)
