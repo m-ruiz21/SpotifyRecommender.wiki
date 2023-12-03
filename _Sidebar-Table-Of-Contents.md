@@ -9,3 +9,5 @@
 - Data
     - [Data Fetching](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Proxy-Documentation)
     - [Data Processing](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Data-Processing)
+- Model
+    - [Model Scope]()
