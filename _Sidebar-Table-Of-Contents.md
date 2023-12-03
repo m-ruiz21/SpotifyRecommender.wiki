@@ -5,6 +5,7 @@
     - [Navigating the Project](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Navigating-The-Project)
 - Project Scope
     - [Context](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Context)
+    - [Goals / Non-Goals](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Goals---Non%E2%80%90Goals)
 - Data
     - [Data Fetching](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Proxy-Documentation)
     - [Data Processing](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Data-Processing)
