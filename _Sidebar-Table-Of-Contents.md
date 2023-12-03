@@ -1,5 +1,5 @@
 # Table of Contents
-Overview
+- Overview
     - [Project Description](https://github.com/m-ruiz21/SpotifyRecommender#readme)
     - [Repo Overview](https://github.com/m-ruiz21/SpotifyRecommender/wiki)
     - [Navigating the Project](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Navigating-The-Project)
