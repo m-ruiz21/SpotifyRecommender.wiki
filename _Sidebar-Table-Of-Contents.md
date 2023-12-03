@@ -14,4 +14,4 @@
     - [Model Architecture](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Model-Architecture)
     - [Model API](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Model-API)
 - Interface (Front-End)
-   - [Functionality]()
+   - [Interface Scope](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Interface-Overview)
