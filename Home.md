@@ -5,3 +5,5 @@ The project is divided into four parts:
 2. The Data Retrieval Modules
 3. The Flask API
 4. The Next.js Front-End (in separate repo, but documentation can be found in this wiki)
+
+Reference the Table of Contents on the right to navigate the wiki!
