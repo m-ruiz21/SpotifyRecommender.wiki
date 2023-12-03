@@ -15,3 +15,4 @@
     - [Model API](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Model-API)
 - Interface (Front-End)
    - [Interface Scope](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Interface-Overview)
+   - [Navigating the Front-End Repo](https://github.com/m-ruiz21/SpotifyRecommender/wiki/Navigating-The-Front%E2%80%90End-Repo)
