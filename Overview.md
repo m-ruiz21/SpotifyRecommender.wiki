@@ -8,4 +8,4 @@ To achieve this, the Program leverages a BERT model fine-tuned for the regressio
 
 The trained model is then deployed to a flask API so the user can interact with it using the front end interface built with Next.js, Tailwind, and Typescript.
 
-For more specific implementation details and how to navigate the repository, you can reference the wiki and this video presentation.
+For more specific implementation details and how to navigate the repository, you can reference the wiki, the [Design Doc](https://docs.google.com/document/d/1zC-kdPw4mLZAQSHgnoq8gnnF_FW-U8kmtuk2DkBA-6E/edit?usp=sharing), or the video presentation.
