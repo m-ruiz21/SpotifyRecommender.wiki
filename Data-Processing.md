@@ -13,5 +13,5 @@ Each playlist will have an entry with its name and the latent factors that make 
 ```
 The labels and their respective vectors are then be loaded, converted to tensors, and then put together into a TensorDataset. This TensorDataset will then be packed into a DataLoader object that will present the data in batches of 13 to our model (since there are 13 latent factors). 
 
-# Division 
+# Data Division 
 The training set makes up 70% of our available data (7,000 playlists), the validation set will makes up 20% of our available data (2,000 playlists), and the test set makes up 10% of our available data (3,000 playlists).
